@@ -1,0 +1,242 @@
+/* 🌿 Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Rufina:wght@700&display=swap');
+
+/* 🌱 General Styling */
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  color: #f1f8e9;
+  line-height: 1.7;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+
+  /* ✨ Magical Multi-Layer Background */
+  background: 
+    radial-gradient(circle at 20% 30%, rgba(255, 255, 200, 0.1), transparent 50%),
+    radial-gradient(circle at 80% 70%, rgba(102, 187, 106, 0.15), transparent 60%),
+    linear-gradient(to bottom right, #002d14, #0b4d2b, #1e4620, #4caf50, #e8f5e9);
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+/* ✨ Header */
+header {
+  background: linear-gradient(90deg, #064420, #0b6e4f, #66bb6a);
+  color: #f5fbe9;
+  text-align: center;
+  padding: 2rem 1rem;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+  animation: fadeIn 1s ease-in-out;
+  border-bottom: 3px solid #81c784;
+}
+header h1 {
+  font-family: "Rufina", serif;
+  margin: 0;
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+  color: #fffde7;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+}
+.tagline {
+  font-style: italic;
+  margin-top: 0.5rem;
+  color: #dcedc8;
+  font-size: 1.05rem;
+}
+nav {
+  margin-top: 1rem;
+}
+nav a {
+  color: #fffde7;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+nav a:hover {
+  background: rgba(255,255,255,0.15);
+  color: #ffe082;
+}
+
+/* 🌴 Hero Section */
+#hero {
+  text-align: center;
+  padding: 4rem 1rem;
+  background: linear-gradient(180deg, rgba(255,255,255,0.05), rgba(0,0,0,0.4)),
+              url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1920&q=80');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  animation: fadeIn 1.5s ease-in-out;
+}
+#hero img {
+  width: 90%;
+  max-width: 900px;
+  border-radius: 18px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.5);
+  transition: transform 0.5s ease;
+}
+#hero img:hover {
+  transform: scale(1.04);
+}
+.hero-text h2 {
+  font-family: "Rufina", serif;
+  color: #ffeb3b;
+  margin-top: 1.5rem;
+  font-size: 2.2rem;
+}
+.hero-text p {
+  color: #f1f8e9;
+  font-size: 1.15rem;
+  max-width: 750px;
+  margin: 1rem auto;
+}
+
+/* 🌻 About Section */
+#about {
+  padding: 3.5rem 1rem;
+  background: linear-gradient(to bottom, #143d2a, #0d2a1b);
+  animation: fadeSlideUp 1.2s ease-in-out;
+}
+#about h2 {
+  font-family: "Rufina", serif;
+  text-align: center;
+  color: #ffee58;
+  font-size: 2.1rem;
+}
+#about p {
+  max-width: 850px;
+  margin: auto;
+  text-align: justify;
+  color: #f1f8e9;
+  line-height: 1.9;
+  font-size: 1.05rem;
+}
+
+/* 🥥 Products */
+#products {
+  background: linear-gradient(to bottom right, #093d25, #145a32, #218838);
+  padding: 3.5rem 1rem;
+}
+#products h2 {
+  font-family: "Rufina", serif;
+  text-align: center;
+  color: #ffeb3b;
+  font-size: 2.1rem;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.8rem;
+  max-width: 1000px;
+  margin: 2rem auto;
+}
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 15px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  padding: 1.8rem;
+  text-align: center;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.card:hover {
+  transform: translateY(-8px) scale(1.04);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.6);
+}
+.card h3 {
+  color: #ffe082;
+  margin-bottom: 0.5rem;
+  font-size: 1.25rem;
+}
+.card p {
+  color: #f1f8e9;
+}
+
+/* 🌸 Gallery */
+#gallery {
+  background: linear-gradient(to bottom, #092015, #145a32, #0c2e1a);
+  padding: 3.5rem 1rem;
+  text-align: center;
+}
+.gallery img {
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+.gallery img:hover {
+  transform: scale(1.07);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.7);
+}
+
+/* 🍃 Contact */
+#contact {
+  background: linear-gradient(to right, #0d2e1c, #1b5e20, #2e7d32);
+  padding: 3.5rem 1rem;
+  text-align: center;
+}
+#contact h2 {
+  color: #ffee58;
+  font-family: "Rufina", serif;
+  font-size: 2rem;
+}
+#contact p {
+  color: #f1f8e9;
+  font-size: 1.1rem;
+  margin: 1rem auto;
+}
+
+/* 🌾 Footer */
+footer {
+  background: linear-gradient(90deg, #0d2617, #1a4728, #145a32);
+  color: #e8f5e9;
+  text-align: center;
+  padding: 2rem 1rem;
+  font-size: 1rem;
+  box-shadow: inset 0 2px 10px rgba(255,255,255,0.1);
+}
+
+/* 🌿 Back to Top Button */
+#topBtn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  z-index: 1000;
+  background: linear-gradient(135deg, #66bb6a, #2e7d32);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  padding: 14px 18px;
+  font-size: 1.3rem;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: none;
+}
+#topBtn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.8);
+  background: linear-gradient(135deg, #81c784, #1b5e20);
+}
+
+/* ✨ Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeSlideUp {
+  0% { opacity: 0; transform: translateY(40px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  header h1 { font-size: 1.8rem; }
+  .hero-text h2 { font-size: 1.5rem; }
+  #about h2, #products h2, #gallery h2, #contact h2 { font-size: 1.7rem; }
+  .card { padding: 1.2rem; }
+}
